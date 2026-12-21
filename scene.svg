@@ -1,0 +1,409 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Bright sunny sky -->
+    <linearGradient id="sunnySky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4FB6F0"/>
+      <stop offset="55%" stop-color="#8BD7FA"/>
+      <stop offset="100%" stop-color="#DDF4FF"/>
+    </linearGradient>
+
+    <!-- Localized rain shadow tint over clothesline -->
+    <linearGradient id="rainShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.46"/>
+      <stop offset="65%" stop-color="#334155" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.30"/>
+    </linearGradient>
+
+    <!-- Stormcloud volume -->
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="45%" stop-color="#3B4759"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+
+    <!-- Sun glow -->
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7AE" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#FDE047" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sunbeam cone on right dry side -->
+    <linearGradient id="sunBeam" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FEF9C3" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Lawn -->
+    <linearGradient id="lawnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7AD14E"/>
+      <stop offset="100%" stop-color="#4A9E32"/>
+    </linearGradient>
+
+    <!-- Raindrop glossy blue -->
+    <linearGradient id="dropGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+
+    <!-- Crisp white shirt gradient -->
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDF2F7"/>
+    </linearGradient>
+
+    <!-- Bed sheet gradient -->
+    <linearGradient id="sheetGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+
+    <!-- Sweater gradient -->
+    <linearGradient id="sweaterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+
+    <!-- Reusable fat raindrop -->
+    <g id="drop">
+      <path d="M0,-24 C8,-8 14,2 14,10 A14,14 0 1,1 -14,10 C-14,2 -8,-8 0,-24 Z" fill="url(#dropGrad)" stroke="#0F172A" stroke-width="4" stroke-linejoin="round"/>
+      <ellipse cx="-4.5" cy="8" rx="3" ry="6" fill="#FFFFFF" opacity="0.85" transform="rotate(-14 -4.5 8)"/>
+    </g>
+
+    <!-- Reusable clothespin -->
+    <g id="pin">
+      <rect x="-7" y="-22" width="14" height="32" rx="3" fill="#F59E0B" stroke="#1E293B" stroke-width="3.5"/>
+      <line x1="0" y1="-20" x2="0" y2="8" stroke="#92400E" stroke-width="2.5"/>
+      <rect x="-8" y="-6" width="16" height="5" rx="1.5" fill="#CBD5E1" stroke="#1E293B" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <!-- 1. SUNNY SKY BACKGROUND -->
+  <rect width="1024" height="1024" fill="url(#sunnySky)"/>
+
+  <!-- Cheerful distant fluffy cloud on sunny right -->
+  <g opacity="0.92">
+    <path d="M710,275 Q710,248 738,248 Q752,226 782,232 Q808,215 836,236 Q864,234 872,260 Q892,262 892,282 Q892,300 868,300 L732,300 Q710,300 710,275 Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Radiant Golden Sun (top right) -->
+  <circle cx="892" cy="126" r="145" fill="url(#sunGlow)"/>
+  <g stroke="#FDE047" stroke-width="11" stroke-linecap="round">
+    <line x1="892" y1="16" x2="892" y2="44"/>
+    <line x1="892" y1="208" x2="892" y2="236"/>
+    <line x1="782" y1="126" x2="810" y2="126"/>
+    <line x1="974" y1="126" x2="1002" y2="126"/>
+    <line x1="814" y1="48" x2="834" y2="68"/>
+    <line x1="950" y1="184" x2="970" y2="204"/>
+    <line x1="970" y1="48" x2="950" y2="68"/>
+    <line x1="834" y1="184" x2="814" y2="204"/>
+  </g>
+  <circle cx="892" cy="126" r="62" fill="#FACC15" stroke="#B45309" stroke-width="5"/>
+  <circle cx="876" cy="110" r="16" fill="#FEF08A" opacity="0.8"/>
+
+  <!-- Warm sunbeam hitting the dry right side of the yard -->
+  <polygon points="845,170 1024,195 1024,990 715,990" fill="url(#sunBeam)"/>
+
+  <!-- 2. BACKYARD HORIZON, BUSHES & WOODEN FENCE -->
+  <!-- Distant leafy shrubs -->
+  <g fill="#3E8E3E" stroke="#1E293B" stroke-width="4.5">
+    <circle cx="52" cy="590" r="76"/>
+    <circle cx="165" cy="575" r="90"/>
+    <circle cx="315" cy="595" r="78"/>
+    <circle cx="495" cy="590" r="82"/>
+    <circle cx="675" cy="585" r="76"/>
+    <circle cx="845" cy="575" r="88"/>
+    <circle cx="975" cy="590" r="84"/>
+  </g>
+
+  <!-- Wooden backyard fence -->
+  <g stroke="#451A03" stroke-width="4">
+    <rect x="0" y="565" width="1024" height="175" fill="#D99B52"/>
+    <!-- Vertical slats -->
+    <g fill="#E2A860">
+      <rect x="0" y="552" width="64" height="188" rx="4"/>
+      <rect x="64" y="552" width="64" height="188" rx="4"/>
+      <rect x="128" y="552" width="64" height="188" rx="4"/>
+      <rect x="192" y="552" width="64" height="188" rx="4"/>
+      <rect x="256" y="552" width="64" height="188" rx="4"/>
+      <rect x="320" y="552" width="64" height="188" rx="4"/>
+      <rect x="384" y="552" width="64" height="188" rx="4"/>
+      <rect x="448" y="552" width="64" height="188" rx="4"/>
+      <rect x="512" y="552" width="64" height="188" rx="4"/>
+      <rect x="576" y="552" width="64" height="188" rx="4"/>
+      <rect x="640" y="552" width="64" height="188" rx="4"/>
+      <rect x="704" y="552" width="64" height="188" rx="4"/>
+      <rect x="768" y="552" width="64" height="188" rx="4"/>
+      <rect x="832" y="552" width="64" height="188" rx="4"/>
+      <rect x="896" y="552" width="64" height="188" rx="4"/>
+      <rect x="960" y="552" width="64" height="188" rx="4"/>
+    </g>
+    <!-- Horizontal rails -->
+    <rect x="0" y="600" width="1024" height="18" fill="#C4833A"/>
+    <rect x="0" y="690" width="1024" height="18" fill="#C4833A"/>
+  </g>
+
+  <!-- Green Lawn -->
+  <rect x="0" y="728" width="1024" height="296" fill="url(#lawnGrad)"/>
+  <line x1="0" y1="728" x2="1024" y2="728" stroke="#1E293B" stroke-width="5"/>
+
+  <!-- Localized dark cloud shadow cast ONLY under the laundry line! -->
+  <polygon points="44,255 688,255 718,1024 0,1024" fill="url(#rainShadow)"/>
+  <ellipse cx="355" cy="906" rx="335" ry="64" fill="#1E293B" opacity="0.24"/>
+
+  <!-- 3. DRY SUNNY DETAIL ON RIGHT: SMUG GINGER CAT SUNBATHING ON DRY PATIO MAT -->
+  <g transform="translate(848, 832)">
+    <!-- Bright yellow sunlit beach mat -->
+    <polygon points="-46,38 142,30 164,98 -28,108" fill="#FDE047" stroke="#1E293B" stroke-width="4.5" stroke-linejoin="round"/>
+    <line x1="-10" y1="36" x2="10" y2="105" stroke="#F59E0B" stroke-width="7"/>
+    <line x1="64" y1="33" x2="84" y2="102" stroke="#F59E0B" stroke-width="7"/>
+    <!-- Curled smug ginger cat -->
+    <ellipse cx="62" cy="54" rx="50" ry="29" fill="#FB923C" stroke="#1E293B" stroke-width="4.5"/>
+    <!-- Tail curled -->
+    <path d="M106,62 C126,50 128,76 100,80 C80,83 62,80 50,74" fill="none" stroke="#EA580C" stroke-width="14" stroke-linecap="round"/>
+    <path d="M106,62 C126,50 128,76 100,80 C80,83 62,80 50,74" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Cat head -->
+    <circle cx="28" cy="44" r="24" fill="#FB923C" stroke="#1E293B" stroke-width="4.5"/>
+    <!-- Ears -->
+    <polygon points="8,32 16,10 28,24" fill="#FB923C" stroke="#1E293B" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="32,23 46,10 50,32" fill="#FB923C" stroke="#1E293B" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Smug closed happy eyes -->
+    <path d="M16,44 Q22,38 28,44" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M33,44 Q39,38 45,44" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Tiny content smile -->
+    <path d="M26,52 Q30,56 34,52" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- 4. CLOTHESLINE POLES & ROPE -->
+  <!-- Left wooden T-pole -->
+  <g stroke="#1E293B" stroke-width="5" stroke-linejoin="round">
+    <rect x="64" y="340" width="28" height="545" rx="6" fill="#92400E"/>
+    <rect x="34" y="348" width="88" height="22" rx="5" fill="#B45309"/>
+  </g>
+  <!-- Right wooden T-pole (behind owner) -->
+  <g stroke="#1E293B" stroke-width="5" stroke-linejoin="round">
+    <rect x="678" y="365" width="24" height="450" rx="5" fill="#92400E"/>
+    <rect x="652" y="372" width="76" height="20" rx="5" fill="#B45309"/>
+  </g>
+
+  <!-- Taut sagging clothesline -->
+  <path d="M78,360 Q380,418 690,382" fill="none" stroke="#1E293B" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- 5. FRESH LAUNDRY ON THE LINE (BOLD HIGH-CONTRAST SILHOUETTES + WET SPLATTER SPOTS!) -->
+
+  <!-- Item A: Warm Butter-Yellow Fitted Sheet (left) -->
+  <g>
+    <path d="M112,374 L268,392 L262,616 Q216,626 184,610 Q144,625 104,608 Z" fill="url(#sheetGrad)" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Subtle fold lines -->
+    <path d="M156,385 L150,598" stroke="#D97706" stroke-width="3.5" opacity="0.45"/>
+    <path d="M214,392 L208,604" stroke="#D97706" stroke-width="3.5" opacity="0.45"/>
+    <!-- Fresh dark wet splatter spots blooming on the dry yellow sheet! -->
+    <g fill="#B45309" opacity="0.42">
+      <circle cx="145" cy="436" r="14"/>
+      <circle cx="155" cy="427" r="6"/>
+      <circle cx="222" cy="472" r="17"/>
+      <circle cx="234" cy="462" r="7"/>
+      <circle cx="176" cy="534" r="12"/>
+    </g>
+    <use href="#pin" transform="translate(132, 376) rotate(-5)"/>
+    <use href="#pin" transform="translate(248, 390) rotate(4)"/>
+  </g>
+
+  <!-- Item B: Crisp White Dress Shirt (HERO CENTERPIECE! Huge contrast!) -->
+  <g>
+    <!-- Shirt body & sleeves -->
+    <path d="M308,394 L350,388 Q386,408 422,388 L464,394 L506,456 L470,486 L454,462 L456,632 Q386,644 316,632 L318,462 L302,486 L266,456 Z" fill="url(#shirtGrad)" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Collar & button placket -->
+    <polygon points="350,388 386,422 364,436 344,404" fill="#FFFFFF" stroke="#1E293B" stroke-width="4.5" stroke-linejoin="round"/>
+    <polygon points="422,388 386,422 408,436 428,404" fill="#FFFFFF" stroke="#1E293B" stroke-width="4.5" stroke-linejoin="round"/>
+    <line x1="386" y1="422" x2="386" y2="634" stroke="#CBD5E1" stroke-width="4"/>
+    <circle cx="386" cy="462" r="4" fill="#64748B"/>
+    <circle cx="386" cy="508" r="4" fill="#64748B"/>
+    <circle cx="386" cy="554" r="4" fill="#64748B"/>
+    <circle cx="386" cy="600" r="4" fill="#64748B"/>
+    <!-- Chest pocket -->
+    <path d="M406,474 L438,474 L438,504 L422,514 L406,504 Z" fill="#F8FAFC" stroke="#94A3B8" stroke-width="3.5"/>
+
+    <!-- UNMISTAKABLE FIRST FAT RAINDROP WET SPOTS BLOOMING ON THE FRESH WHITE SHIRT -->
+    <g fill="#64748B" opacity="0.45">
+      <circle cx="348" cy="466" r="20"/>
+      <circle cx="332" cy="452" r="8"/>
+      <circle cx="426" cy="526" r="22"/>
+      <circle cx="444" cy="512" r="9"/>
+      <circle cx="362" cy="566" r="16"/>
+      <circle cx="484" cy="456" r="13"/>
+    </g>
+    <!-- Splash crowns on shoulders where raindrops JUST landed -->
+    <g stroke="#38BDF8" stroke-width="5" stroke-linecap="round" fill="none">
+      <path d="M332,374 L322,356"/>
+      <path d="M348,370 L348,350"/>
+      <path d="M364,374 L374,356"/>
+      <path d="M430,376 L422,358"/>
+      <path d="M446,374 L452,354"/>
+    </g>
+
+    <use href="#pin" transform="translate(332, 391) rotate(-4)"/>
+    <use href="#pin" transform="translate(442, 391) rotate(5)"/>
+  </g>
+
+  <!-- Item C: Pair of Bright Red-and-White Striped Socks (right side, last sock just clipped!) -->
+  <g>
+    <!-- Sock 1 -->
+    <path d="M498,396 L532,395 L535,472 L552,492 Q558,510 538,516 L506,512 Q494,504 496,482 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M499,420 L533,419 M500,444 L534,443 M501,468 L535,467" stroke="#EF4444" stroke-width="11"/>
+    <path d="M498,396 L532,395 L535,472 L552,492 Q558,510 538,516 L506,512 Q494,504 496,482 Z" fill="none" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <use href="#pin" transform="translate(516, 394) rotate(-3)"/>
+
+    <!-- Sock 2 (THE VERY LAST SOCK being clipped right now!) -->
+    <path d="M562,394 L596,392 L598,468 L616,488 Q622,506 602,512 L570,508 Q558,500 560,478 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M563,418 L597,416 M564,442 L598,440 M565,466 L598,464" stroke="#EF4444" stroke-width="11"/>
+    <path d="M562,394 L596,392 L598,468 L616,488 Q622,506 602,512 L570,508 Q558,500 560,478 Z" fill="none" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <use href="#pin" transform="translate(582, 392) rotate(12)"/>
+  </g>
+
+  <!-- 6. THE OWNER (FOREGROUND-RIGHT): FROZEN MID-CLIP, EMPTY BASKET, DEADPAN BETRAYAL STARING STRAIGHT UP! -->
+  <g id="owner">
+    <!-- Jeans / Legs -->
+    <path d="M652,742 L642,928 L698,928 L712,796 L724,928 L780,928 L770,742 Z" fill="#334155" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Sneakers -->
+    <path d="M622,928 L704,928 L704,954 L612,954 Q610,934 622,928 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M718,928 L798,928 Q808,934 806,954 L718,954 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+
+    <!-- Clean raised left sleeve reaching to the final clothespin -->
+    <path d="M652,618 C614,556 592,484 584,414 L622,408 C630,468 650,524 686,584 Z" fill="url(#sweaterGrad)" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Left hand frozen right on the clothespin -->
+    <circle cx="598" cy="398" r="20" fill="#FDBA74" stroke="#1E293B" stroke-width="5"/>
+
+    <!-- Torso (Bright Orange Sweater — huge contrast against sky & shadow!) -->
+    <path d="M648,576 Q712,560 778,580 L792,752 L644,752 Z" fill="url(#sweaterGrad)" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Unrotated clean neck connecting torso to head -->
+    <rect x="694" y="534" width="38" height="48" rx="14" fill="#FDBA74" stroke="#1E293B" stroke-width="5.5"/>
+    <!-- Collar rib -->
+    <path d="M684,572 Q713,592 742,572" fill="none" stroke="#9A3412" stroke-width="5"/>
+
+    <!-- Head tilted UP toward the dark stormcloud in pure deadpan betrayal! -->
+    <g transform="translate(714, 492) rotate(-22)">
+      <!-- Hair back -->
+      <path d="M-56,10 C-68,-24 -48,-68 4,-70 C50,-72 74,-34 64,18 C56,48 36,64 12,62 Z" fill="#292524" stroke="#1E293B" stroke-width="5.5"/>
+      <!-- Face -->
+      <ellipse cx="-6" cy="4" rx="54" ry="59" fill="#FDBA74" stroke="#1E293B" stroke-width="5.5"/>
+      <!-- Hair bangs -->
+      <path d="M-48,-26 C-22,-60 36,-64 58,-22 C64,-6 60,14 48,26 C44,4 36,-14 14,-20 C-8,-26 -28,-18 -48,-26 Z" fill="#292524" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+      <!-- Ear -->
+      <circle cx="46" cy="14" r="13" fill="#FDBA74" stroke="#1E293B" stroke-width="5"/>
+
+      <!-- DEADPAN BETRAYED EYES STARING STRAIGHT UP AT THE CLOUD -->
+      <ellipse cx="-28" cy="-2" rx="14" ry="15" fill="#FFFFFF" stroke="#1E293B" stroke-width="4.5"/>
+      <circle cx="-28" cy="-8" r="5" fill="#0F172A"/>
+      <path d="M-44,-11 L-12,-11" stroke="#1E293B" stroke-width="5.5" stroke-linecap="round"/>
+
+      <ellipse cx="6" cy="-2" rx="14" ry="15" fill="#FFFFFF" stroke="#1E293B" stroke-width="4.5"/>
+      <circle cx="6" cy="-8" r="5" fill="#0F172A"/>
+      <path d="M-10,-11 L22,-11" stroke="#1E293B" stroke-width="5.5" stroke-linecap="round"/>
+
+      <!-- Flat unamused eyebrows -->
+      <path d="M-43,-24 L-14,-22" fill="none" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-8,-22 L21,-24" fill="none" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- Nose -->
+      <path d="M-14,10 L-22,22 L-10,25" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Flat deadpan betrayed mouth -->
+      <path d="M-28,40 Q-11,34 6,41" fill="none" stroke="#1E293B" stroke-width="5.5" stroke-linecap="round"/>
+
+      <!-- FAT RAINDROP SPLASHING RIGHT ON TOP OF FOREHEAD / HAIRLINE! -->
+      <path d="M-18,-62 C-12,-50 -7,-44 -7,-38 A11,11 0 1,1 -29,-38 C-29,-44 -24,-50 -18,-62 Z" fill="url(#dropGrad)" stroke="#0F172A" stroke-width="3.5"/>
+      <!-- Splash spray radiating cleanly above the head -->
+      <g stroke="#38BDF8" stroke-width="5.5" stroke-linecap="round">
+        <line x1="-38" y1="-48" x2="-58" y2="-64"/>
+        <line x1="-24" y1="-64" x2="-30" y2="-86"/>
+        <line x1="-4" y1="-62" x2="8" y2="-84"/>
+        <line x1="6" y1="-46" x2="26" y2="-56"/>
+      </g>
+    </g>
+
+    <!-- EMPTY PLASTIC LAUNDRY BASKET tucked under right arm (proves ALL laundry was just hung!) -->
+    <g transform="translate(756, 650) rotate(6)">
+      <!-- Inside rim showing it's completely EMPTY -->
+      <ellipse cx="64" cy="10" rx="68" ry="18" fill="#1E3A8A" stroke="#1E293B" stroke-width="5"/>
+      <!-- Basket body -->
+      <path d="M-4,10 L14,116 Q64,130 114,116 L132,10 Q64,26 -4,10 Z" fill="#60A5FA" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+      <!-- Cutout diamond ventilation slots -->
+      <g fill="#1E3A8A" stroke="#1E293B" stroke-width="3">
+        <rect x="24" y="42" width="18" height="26" rx="5"/>
+        <rect x="55" y="46" width="18" height="26" rx="5"/>
+        <rect x="86" y="42" width="18" height="26" rx="5"/>
+        <rect x="30" y="80" width="16" height="22" rx="4"/>
+        <rect x="56" y="84" width="16" height="22" rx="4"/>
+        <rect x="82" y="80" width="16" height="22" rx="4"/>
+      </g>
+      <!-- Top rim lip -->
+      <path d="M-8,10 Q64,30 136,10" fill="none" stroke="#93C5FD" stroke-width="10" stroke-linecap="round"/>
+      <path d="M-8,10 Q64,30 136,10" fill="none" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Right arm & hand holding the empty basket -->
+    <path d="M768,600 C802,630 812,676 792,704 L760,694 C774,672 770,642 746,620 Z" fill="url(#sweaterGrad)" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="776" cy="696" r="19" fill="#FDBA74" stroke="#1E293B" stroke-width="5"/>
+  </g>
+
+  <!-- 7. THE PETTY, LOCALIZED DARK STORMCLOUD (PARKED DIRECTLY OVER THE LAUNDRY LINE ONLY!) -->
+  <g id="stormcloud">
+    <path d="M96,266
+             C44,266 22,226 42,184
+             C56,154 88,144 114,150
+             C122,94 176,58 238,74
+             C272,34 348,26 398,64
+             C448,38 524,52 554,104
+             C612,96 664,132 668,184
+             C706,196 716,248 674,266
+             Z"
+          fill="url(#cloudGrad)" stroke="#0F172A" stroke-width="7" stroke-linejoin="round"/>
+    <!-- Inner moody cloud highlights & dark belly -->
+    <path d="M138,154 C156,112 200,92 246,106 C276,72 344,68 386,98" fill="none" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+    <path d="M96,252 L666,252" stroke="#0F172A" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+
+    <!-- Subtle grumpy/smug brow silhouette on cloud? NO—keep it pure natural comic cloud, no cheesy cartoon face on cloud! -->
+  </g>
+
+  <!-- 8. BIG FAT GLOSSY FIRST RAINDROPS (ORGANIC STAGGERED FIRST-SECOND DOWNPOUR, HUGE & READABLE AT 300px!) -->
+  <g>
+    <!-- Upper drops breaking loose from the localized cloud -->
+    <use href="#drop" transform="translate(136, 304) scale(1.12) rotate(7)"/>
+    <use href="#drop" transform="translate(228, 326) scale(1.28) rotate(7)"/>
+    <use href="#drop" transform="translate(332, 298) scale(1.36) rotate(7)"/>
+    <use href="#drop" transform="translate(446, 324) scale(1.26) rotate(7)"/>
+    <use href="#drop" transform="translate(556, 302) scale(1.14) rotate(7)"/>
+    <use href="#drop" transform="translate(648, 344) scale(1.20) rotate(7)"/>
+
+    <!-- Mid-air drops just about to hit the laundry -->
+    <use href="#drop" transform="translate(186, 408) scale(1.06) rotate(7)"/>
+    <use href="#drop" transform="translate(292, 368) scale(0.98) rotate(7)"/>
+    <use href="#drop" transform="translate(486, 368) scale(1.16) rotate(7)"/>
+
+    <!-- Lower drops falling past the clothesline toward wet lawn -->
+    <use href="#drop" transform="translate(128, 672) scale(1.04) rotate(7)"/>
+    <use href="#drop" transform="translate(274, 704) scale(1.16) rotate(7)"/>
+    <use href="#drop" transform="translate(422, 728) scale(1.12) rotate(7)"/>
+    <use href="#drop" transform="translate(534, 654) scale(1.06) rotate(7)"/>
+
+    <!-- Crisp rain streaks framing the localized downpour edge -->
+    <g stroke="#38BDF8" stroke-width="5" stroke-linecap="round" opacity="0.72">
+      <line x1="104" y1="286" x2="94" y2="334"/>
+      <line x1="292" y1="282" x2="282" y2="328"/>
+      <line x1="392" y1="280" x2="382" y2="336"/>
+      <line x1="590" y1="284" x2="580" y2="330"/>
+      <line x1="180" y1="646" x2="170" y2="692"/>
+      <line x1="342" y1="664" x2="332" y2="712"/>
+      <line x1="484" y1="628" x2="474" y2="678"/>
+    </g>
+
+    <!-- Little puddle rings forming on the lawn strictly under the clothesline -->
+    <g fill="none" stroke="#38BDF8" stroke-width="4.5" opacity="0.8">
+      <ellipse cx="146" cy="846" rx="34" ry="10"/>
+      <ellipse cx="322" cy="884" rx="44" ry="12"/>
+      <ellipse cx="486" cy="856" rx="32" ry="9"/>
+    </g>
+  </g>
+</svg>
